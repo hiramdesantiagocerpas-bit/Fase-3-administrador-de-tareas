@@ -1,0 +1,14 @@
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\bin\Debug\net10.0\Fase 3 administrador de tareas.exe
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\bin\Debug\net10.0\Fase 3 administrador de tareas.deps.json
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\bin\Debug\net10.0\Fase 3 administrador de tareas.runtimeconfig.json
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\bin\Debug\net10.0\Fase 3 administrador de tareas.dll
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\bin\Debug\net10.0\Fase 3 administrador de tareas.pdb
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.AssemblyInfoInputs.cache
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.AssemblyInfo.cs
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.csproj.CoreCompileInputs.cache
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.dll
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\refint\Fase 3 administrador de tareas.dll
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.pdb
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\Fase 3 administrador de tareas.genruntimeconfig.cache
+C:\Users\desan\OneDrive\Escritorio\Fase 3 administrador de tareas\obj\Debug\net10.0\ref\Fase 3 administrador de tareas.dll
